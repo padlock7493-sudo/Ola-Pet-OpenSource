@@ -6,7 +6,7 @@ Ola 是一只会跟着 Codex 任务状态做动作的桌面熊猫。Windows x64 
 
 ## 第一次使用
 
-1. 在本仓库的 **Releases** 里找到同一版本的 `Ola-Pet-<版本>-windows-x64-portable.zip` 和同名的 `.zip.sha256` 文件。如果页面只有源码，可以按下方步骤自行构建。
+1. [下载 Windows x64 免安装版 ZIP](https://github.com/padlock7493-sudo/Ola-Pet-OpenSource/releases/download/v0.1.0/Ola-Pet-0.1.0-windows-x64-portable.zip) 和 [SHA-256 校验文件](https://github.com/padlock7493-sudo/Ola-Pet-OpenSource/releases/download/v0.1.0/Ola-Pet-0.1.0-windows-x64-portable.zip.sha256)。[v0.1.0 发布页](https://github.com/padlock7493-sudo/Ola-Pet-OpenSource/releases/tag/v0.1.0) 也提供这两个文件。请保留默认文件名，方便核对。
 2. 核对校验值后，右键 ZIP 选择「全部解压」。请保留整个 `Ola Pet-win32-x64` 文件夹，单独复制 EXE 会丢失运行文件。
 3. 双击文件夹中的 `Ola Pet.exe`。熊猫首次出现在主屏右下角。打开 Codex 并开始任务，熊猫就会跟随任务状态切换动作。
 4. 双击熊猫查看用量。想找回隐藏的熊猫或退出时，右键单击 Windows 通知区域里的熊猫图标。图标可能收在「显示隐藏的图标」中。

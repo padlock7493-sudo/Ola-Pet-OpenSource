@@ -9,12 +9,18 @@
   <a href="docs/design/ola-pet.mp4?raw=true"><strong>▶ 观看《Ola 的一天》</strong></a> · 24 秒 · 原声 MP4
 </p>
 
+<p align="center">
+  <a href="https://github.com/padlock7493-sudo/Ola-Pet-OpenSource/releases/download/v0.1.0/Ola-Pet-0.1.0-windows-x64-portable.zip"><strong>⬇ 下载 Windows 免安装版</strong></a>　·　<a href="README_MACOS.md#开发与本机构建"><strong>macOS 本地构建指南</strong></a>
+</p>
+
 | 平台 | 如何开始 |
 | --- | --- |
-| [Windows x64](README_WINDOWS.md) | 在 Releases 中选择 Windows 便携 ZIP，完整解压后运行 `Ola Pet.exe`。测试版未签名。 |
-| [macOS · Apple Silicon](README_MACOS.md) | 下载源码，在本机运行或构建开发版。当前未做 Developer ID 签名或 Apple 公证。 |
+| [Windows x64](README_WINDOWS.md) | 下载上方的便携 ZIP，完整解压后双击 `Ola Pet.exe`。无需安装 Node.js。当前为未签名测试版。 |
+| [macOS · Apple Silicon](README_MACOS.md) | [下载源码](https://github.com/padlock7493-sudo/Ola-Pet-OpenSource/archive/refs/tags/v0.1.0.zip)，按指南在本机构建。当前未做 Developer ID 签名或 Apple 公证。 |
 
-没有发布附件时，两端都可以用 Node.js 24 在源码目录运行 `npm ci` 和 `npm run dev`。各平台的测试与打包命令见上表。
+[查看 v0.1.0 发布说明](https://github.com/padlock7493-sudo/Ola-Pet-OpenSource/releases/tag/v0.1.0) · [下载 Windows SHA-256 校验文件](https://github.com/padlock7493-sudo/Ola-Pet-OpenSource/releases/download/v0.1.0/Ola-Pet-0.1.0-windows-x64-portable.zip.sha256)
+
+**Code → Download ZIP** 下载的是源码。Windows 用户想直接使用，请选上方的免安装版。
 
 **试试这三个动作**
 
