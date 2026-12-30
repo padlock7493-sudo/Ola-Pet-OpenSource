@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none';" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ola 宠物菜单</title>
+    <link rel="stylesheet" href="./pet-menu.css" />
+  </head>
+  <body>
+    <div id="menu" role="menu" aria-label="Ola 宠物操作">
+      <button type="button" role="menuitem" class="featured" data-action="annual-share">年度总结<span class="arrow" aria-hidden="true">↗</span></button>
+      <div role="separator"></div>
+      <button type="button" role="menuitemcheckbox" aria-checked="false" data-action="always-on-top"><span class="mark" aria-hidden="true">✓</span>窗口置顶<span class="switch" aria-hidden="true"></span></button>
+      <button type="button" role="menuitemcheckbox" aria-checked="false" data-action="click-through"><span class="mark" aria-hidden="true">◌</span>点击穿透<span class="switch" aria-hidden="true"></span></button>
+      <div role="separator"></div>
+      <button type="button" role="menuitem" data-action="toggle-visible"><span class="mark" aria-hidden="true">−</span><span id="visibilityLabel">隐藏熊猫</span></button>
+      <button type="button" role="menuitem" class="quit" data-action="quit"><span class="mark" aria-hidden="true">×</span>退出 Ola</button>
+    </div>
+    <script src="./pet-menu.js" defer></script>
+  </body>
+</html>

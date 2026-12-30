@@ -1,0 +1,1404 @@
+{
+  "schemaVersion": "1.0.0",
+  "actions": {
+    "typing": {
+      "label": "敲键盘",
+      "stateMappings": [
+        "working"
+      ],
+      "frameCount": 24,
+      "furCalibrationDelta": [
+        2,
+        -4,
+        -4
+      ],
+      "transparentRgbViolations": 0,
+      "magentaSpillPixels": 0,
+      "lowAlphaPixels": 3755,
+      "hardCutFrames": [],
+      "detachedComponentFrames": [],
+      "neutralDarkHeightRange": [
+        157,
+        192
+      ],
+      "groundBottomRange": [
+        239,
+        241
+      ],
+      "frames": [
+        {
+          "file": "frame_000.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            48,
+            42,
+            194,
+            239
+          ],
+          "groundBottom": 239,
+          "neutralDarkHeight": 189,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            24045
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 176,
+          "sha256": "ba83699e6ebc9b96f0297b0780e5426d29f4abbe5aad8b57adc2e5f438ce2fe1"
+        },
+        {
+          "file": "frame_001.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            36,
+            44,
+            194,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 192,
+          "hardCutEdgePixels": {
+            "left": 1,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            23703
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 179,
+          "sha256": "4846bd6621965373e1723e2a93a740970609e6d7759e82a0948090c08de1deb0"
+        },
+        {
+          "file": "frame_002.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            40,
+            47,
+            211,
+            239
+          ],
+          "groundBottom": 239,
+          "neutralDarkHeight": 187,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            23463
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 145,
+          "sha256": "909c24c5c6f73604106a2f4b469cd9f021a327d4cbf11bde4ef3e854a320f0c1"
+        },
+        {
+          "file": "frame_003.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            46,
+            65,
+            201,
+            239
+          ],
+          "groundBottom": 239,
+          "neutralDarkHeight": 164,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 1,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            21428
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 127,
+          "sha256": "b57a435ebdd1e8dc905283344fe582169b56c0fc471a22980a25ae8900ed71e3"
+        },
+        {
+          "file": "frame_004.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            42,
+            66,
+            195,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 167,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            20840
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 134,
+          "sha256": "ded899407392f885ca65a11089731dd439b75953cf2e2e1a2435fab2dd131d46"
+        },
+        {
+          "file": "frame_005.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            43,
+            59,
+            208,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 178,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 3,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            22391
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 141,
+          "sha256": "20f1e730d848eeb3b6f70abddc78f520e3ec3a7d93d1a22fd371cc124cbe6042"
+        },
+        {
+          "file": "frame_006.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            44,
+            46,
+            193,
+            239
+          ],
+          "groundBottom": 239,
+          "neutralDarkHeight": 184,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 1,
+            "top": 1
+          },
+          "alphaComponentAreas": [
+            23477
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 140,
+          "sha256": "3b23799785b5f021127ad64d1b75c12e10828dbc99b0481c95c7e8121f620eab"
+        },
+        {
+          "file": "frame_007.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            38,
+            59,
+            197,
+            241
+          ],
+          "groundBottom": 241,
+          "neutralDarkHeight": 177,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            21517
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 189,
+          "sha256": "f8cb1970fa8cddae3ce938e9effcefe4683f069f4e8072d066df87bde8315e81"
+        },
+        {
+          "file": "frame_008.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            40,
+            51,
+            204,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 185,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            23144
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 152,
+          "sha256": "5e5ef1048e3829b8be68311db42908d5f973af2afb0ac3c0f6bba73fce1d2387"
+        },
+        {
+          "file": "frame_009.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            43,
+            52,
+            196,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 181,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            23337
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 147,
+          "sha256": "d8e43801b2fb98bf36dbd2a0fa576711986b847f26e9915c246ca4a513660620"
+        },
+        {
+          "file": "frame_010.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            41,
+            63,
+            195,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            21055
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 169,
+          "sha256": "3d595b720357f452e9f3467802161fc3d4a8476e00a8a768523c028da50ece77"
+        },
+        {
+          "file": "frame_011.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            42,
+            57,
+            212,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 181,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            22756
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 147,
+          "sha256": "2238f461664d3a766b92d8d2be4378a41c5fe6c23d546096f678c1040b55b806"
+        },
+        {
+          "file": "frame_012.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            38,
+            52,
+            195,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 182,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            22950
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 153,
+          "sha256": "6106eb335629b4eb67cbcb380031ab4ea616d1ae4caf914af618c3c1782392a5"
+        },
+        {
+          "file": "frame_013.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            39,
+            76,
+            193,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 157,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 1
+          },
+          "alphaComponentAreas": [
+            19945
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 148,
+          "sha256": "821ea0b8c633fec2329dd080eac6787d446b4395f92a9c7dcdd6b75093801ecc"
+        },
+        {
+          "file": "frame_014.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            43,
+            51,
+            207,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 185,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 1,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            23241
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 177,
+          "sha256": "302780753b6a4daaabe76cc955249e84e0d0fa28fed521ec0f7dee05a94993dd"
+        },
+        {
+          "file": "frame_015.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            43,
+            47,
+            195,
+            239
+          ],
+          "groundBottom": 239,
+          "neutralDarkHeight": 185,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            23579
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 147,
+          "sha256": "55f6a71aaa79ed1e34ba9f48aba4bf79d88d871ab4542c075ebd159946ca7b22"
+        },
+        {
+          "file": "frame_016.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            38,
+            59,
+            195,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 176,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 1
+          },
+          "alphaComponentAreas": [
+            21512
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 182,
+          "sha256": "92dcfbd0609e93da21a8b5572cef018f6914f5bdf13d8e00206abb5e4a9ae5eb"
+        },
+        {
+          "file": "frame_017.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            41,
+            47,
+            204,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 189,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            23660
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 171,
+          "sha256": "e7bfb4debf9d05a648fb2b45bb40939e7d333b8db1f9ca079f6b033618961a13"
+        },
+        {
+          "file": "frame_018.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            37,
+            48,
+            194,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 183,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            23483
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 176,
+          "sha256": "74d817b8dc49ccef95949eafd6dd48cb10ec0b24cd8fba93fdc82240cfbf5bac"
+        },
+        {
+          "file": "frame_019.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            38,
+            71,
+            193,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 161,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            19909
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 135,
+          "sha256": "0c9084e3e54e2406e80490a5d61dcf41d653590568979f0c649400cad3dec0ec"
+        },
+        {
+          "file": "frame_020.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            40,
+            53,
+            202,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 181,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 2,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            22857
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 149,
+          "sha256": "38013ed15911979dbb501d3d2da72f9ffbd5c53e01b9bb2c3dc4a2479f3c1ec4"
+        },
+        {
+          "file": "frame_021.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            46,
+            42,
+            195,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 189,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            24190
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 161,
+          "sha256": "72e1f03277fa689ca71f5e802fc6a951b39ca3642e2334bbb94e80f8610cd2bf"
+        },
+        {
+          "file": "frame_022.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            42,
+            62,
+            193,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 171,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            21273
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 153,
+          "sha256": "a589747a9a0185bac79315b3b4231e198ebf5c61676008eaf87c613cb6cfd2ea"
+        },
+        {
+          "file": "frame_023.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            43,
+            42,
+            193,
+            240
+          ],
+          "groundBottom": 240,
+          "neutralDarkHeight": 186,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            23800
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 157,
+          "sha256": "fb5b9f9b52fb0b90e0c09379c9005313647e839c8a0ff9768f649fdf91b38727"
+        }
+      ]
+    },
+    "white_flag": {
+      "label": "举白旗",
+      "stateMappings": [
+        "waiting",
+        "failed"
+      ],
+      "frameCount": 24,
+      "furCalibrationDelta": [
+        -1,
+        -6,
+        -6
+      ],
+      "transparentRgbViolations": 0,
+      "magentaSpillPixels": 0,
+      "lowAlphaPixels": 4873,
+      "hardCutFrames": [],
+      "detachedComponentFrames": [],
+      "neutralDarkHeightRange": [
+        163,
+        172
+      ],
+      "groundBottomRange": [
+        237,
+        238
+      ],
+      "frames": [
+        {
+          "file": "frame_000.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            70,
+            48,
+            237,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 167,
+          "hardCutEdgePixels": {
+            "left": 1,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            20255
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 164,
+          "sha256": "3e5e36c777f219083b20fbce60d47a7269d3e22a0d852f14333ab6dc2c08e984"
+        },
+        {
+          "file": "frame_001.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            63,
+            53,
+            241,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            20442
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 185,
+          "sha256": "153bb2718d2c06f03185074192b0689e643612844821c4cd7d9b617182210414"
+        },
+        {
+          "file": "frame_002.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            52,
+            45,
+            249,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 172,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            23467
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 214,
+          "sha256": "32c8f1b861c21bd14fb0e4b6ac6547c14a8383b7867cfb0bb5ad62066c369b31"
+        },
+        {
+          "file": "frame_003.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            68,
+            41,
+            243,
+            237
+          ],
+          "groundBottom": 237,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            22140
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 204,
+          "sha256": "11d33dacc8e337f69acde0b3fc68b4fa96c85f105848ceda81c76c7a20127227"
+        },
+        {
+          "file": "frame_004.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            62,
+            42,
+            250,
+            237
+          ],
+          "groundBottom": 237,
+          "neutralDarkHeight": 171,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            22898
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 191,
+          "sha256": "c1c2866f971db147cd82ca9690c2ac6d4133fec2533706edd5448515a3e68bab"
+        },
+        {
+          "file": "frame_005.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            56,
+            63,
+            188,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            16351
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 136,
+          "sha256": "99f6e221478e7b4f47da78daa793e44ca8bef32a546c08ea87e61233e59766ab"
+        },
+        {
+          "file": "frame_006.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            56,
+            63,
+            203,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            17114
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 178,
+          "sha256": "d9bf5d42732291f220fef03f9e27906ac47afe46841730cfe33adae71afd1ab9"
+        },
+        {
+          "file": "frame_007.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            50,
+            47,
+            240,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 171,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            20265
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 230,
+          "sha256": "a16219b0757e6285afccf60407d537e54333f7ffde768e89de0188311b730d7d"
+        },
+        {
+          "file": "frame_008.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            44,
+            35,
+            247,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 171,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            20800
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 245,
+          "sha256": "45313103f9f21769c2c90406ac441bca1b5f67ce17833298d804f4077ee61290"
+        },
+        {
+          "file": "frame_009.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            53,
+            23,
+            242,
+            237
+          ],
+          "groundBottom": 237,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            20874
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 186,
+          "sha256": "1c431edc3011fcbf57c557f0b3e7a8017354f505b70fa2888e7fbe2ba4cbc46a"
+        },
+        {
+          "file": "frame_010.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            49,
+            47,
+            227,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 4
+          },
+          "alphaComponentAreas": [
+            18668
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 195,
+          "sha256": "fc2e1c2820cbd84da617374ded619e6ee4295e700c54f75d3e66add12ec6bc02"
+        },
+        {
+          "file": "frame_011.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            43,
+            25,
+            235,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 171,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            20880
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 227,
+          "sha256": "240290cccd79ac808f0c685786a6e147f80f3a9221496c2dc68e04231cb113c1"
+        },
+        {
+          "file": "frame_012.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            54,
+            54,
+            225,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 163,
+          "hardCutEdgePixels": {
+            "left": 4,
+            "right": 0,
+            "top": 2
+          },
+          "alphaComponentAreas": [
+            17148
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 202,
+          "sha256": "51efe0f6d1f7c8f1b4dbea31be1f96d681d41c1233a21675af47df6154cc28ff"
+        },
+        {
+          "file": "frame_013.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            46,
+            28,
+            232,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 4
+          },
+          "alphaComponentAreas": [
+            20289
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 225,
+          "sha256": "22f5d0f304d314929b77fd3d7f860b5aa934728c531d91703e16e86478901325"
+        },
+        {
+          "file": "frame_014.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            47,
+            30,
+            226,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            19402
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 205,
+          "sha256": "a784e1b45aa10a464739a7efbfee6d049abb996dcc0bfecfe5ee4c986b579105"
+        },
+        {
+          "file": "frame_015.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            43,
+            17,
+            241,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            20728
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 216,
+          "sha256": "7cfa41f9b0e08b9d30c8806bbd99c14ebf838727e6eda678d3904a321e999b40"
+        },
+        {
+          "file": "frame_016.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            48,
+            22,
+            232,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            19986
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 202,
+          "sha256": "eeb2319b320a14d5e4d31da596c6e3296717e5c944a7d15d3490f6df7c32adef"
+        },
+        {
+          "file": "frame_017.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            45,
+            27,
+            226,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            19884
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 228,
+          "sha256": "7a43d547bd23327aa5b52cd98cbef2c56146316755992724c4cfbeaea0593ec2"
+        },
+        {
+          "file": "frame_018.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            55,
+            34,
+            238,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 2,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            19990
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 238,
+          "sha256": "55bc2712b70a279e6cefc6b3be757dc9c42a39c0f6960887410764f3827fe5c4"
+        },
+        {
+          "file": "frame_019.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            49,
+            22,
+            209,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 171,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            18752
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 188,
+          "sha256": "976dd515a0a833b8dee236ba5beaca95c6e5ef3dab76cc2f6a40910234cc8df3"
+        },
+        {
+          "file": "frame_020.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            49,
+            47,
+            227,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 4
+          },
+          "alphaComponentAreas": [
+            18668
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 195,
+          "sha256": "fc2e1c2820cbd84da617374ded619e6ee4295e700c54f75d3e66add12ec6bc02"
+        },
+        {
+          "file": "frame_021.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            47,
+            37,
+            235,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 171,
+          "hardCutEdgePixels": {
+            "left": 1,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            19423
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 205,
+          "sha256": "b75608ad1da13045a3d35d7aa65f7e385970dc3fdee898f2ca030b1c39cb9148"
+        },
+        {
+          "file": "frame_022.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            46,
+            37,
+            232,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 171,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "alphaComponentAreas": [
+            19589
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 212,
+          "sha256": "25d345e98e9508d63dc53249461b2cd7126b85d2a592194373ce3a8b5baf33c7"
+        },
+        {
+          "file": "frame_023.png",
+          "mode": "RGBA",
+          "size": [
+            256,
+            256
+          ],
+          "alphaBounds": [
+            45,
+            39,
+            242,
+            238
+          ],
+          "groundBottom": 238,
+          "neutralDarkHeight": 170,
+          "hardCutEdgePixels": {
+            "left": 0,
+            "right": 0,
+            "top": 1
+          },
+          "alphaComponentAreas": [
+            19397
+          ],
+          "transparentRgbViolations": 0,
+          "magentaSpillPixels": 0,
+          "lowAlphaPixels": 202,
+          "sha256": "cb57beba51fe6e12ab2d5630a16d2f60fa04ddc52286f80f0fa39abd1649d710"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self';"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ola宠</title>
+    <link rel="stylesheet" href="./pet.css" />
+  </head>
+  <body>
+    <!-- 唯一产品界面：熊猫与动作特效。 / The only product surface: panda and action effects. -->
+    <main id="petRoot" class="pet-shell" aria-label="Q版中国大熊猫幼崽">
+      <section id="spriteStage" class="sprite-stage" aria-hidden="true">
+        <img id="petFxSprite" class="pet-fx-sprite" alt="" draggable="false" hidden />
+        <img id="petSprite" class="pet-sprite" alt="" draggable="false" />
+        <div id="debugOverlay" class="debug-overlay"></div>
+      </section>
+    </main>
+    <script src="./pet-assets.js"></script>
+    <script src="./pet-timeline.js"></script>
+    <script src="./pet.js"></script>
+  </body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "name": "ola-pet",
+  "productName": "Ola Pet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ola Pet - open-source Codex status desktop pet",
+  "main": "apps/desktop/dist/electron-main/main.js",
+  "scripts": {
+    "build": "node scripts/clean-dist.mjs && tsc -p apps/desktop/tsconfig.json",
+    "typecheck": "tsc -p apps/desktop/tsconfig.json --noEmit",
+    "dev": "npm run build && electron .",
+    "package:mac": "npm run build:icon && npm run build && node scripts/package-app.mjs",
+    "test:mac": "npm run build && node scripts/test-macos.mjs",
+    "test:release:mac": "npm run test:release && node scripts/test-account-usage.mjs && node scripts/test-macos.mjs",
+    "test:package:mac": "node scripts/verify-macos-package.mjs && npm run verify:frozen-actions && node scripts/test-macos.mjs --packaged",
+    "package:win": "npm run build:icon:win && npm run build && node scripts/package-app.mjs win32",
+    "build:icon:win": "node scripts/build-windows-icon.mjs",
+    "test:windows": "npm run build && node scripts/test-windows.mjs",
+    "test:release:win": "npm run build && npm run typecheck && node scripts/test-account-usage.mjs && node scripts/test-local-store.mjs && node scripts/test-zstd-frame.mjs && node scripts/test-usage-history.mjs && node scripts/test-usage-repair.mjs && node scripts/test-main-media.mjs && node scripts/test-codex-monitor.mjs && node scripts/test-window-geometry.mjs && node scripts/test-pet-assets.mjs && node scripts/test-pet-interactions.mjs && node scripts/test-status-actions.mjs && node scripts/test-app-shell.mjs && node scripts/test-panel-ui.mjs && node scripts/test-windows.mjs && node scripts/test-pet-edge-preview.mjs && node scripts/check-worktree.mjs",
+    "build:icon": "node scripts/build-app-icon.mjs",
+    "test:store": "npm run build && node scripts/test-local-store.mjs && node scripts/test-zstd-frame.mjs && node scripts/test-usage-history.mjs && node scripts/test-usage-repair.mjs",
+    "test:main-media": "npm run build && node scripts/test-main-media.mjs",
+    "test:monitor": "npm run build && node scripts/test-codex-monitor.mjs",
+    "test:panel-ui": "npm run build && node scripts/test-panel-ui.mjs",
+    "test:pet-interactions": "node scripts/test-pet-interactions.mjs",
+    "test:pet-assets": "node scripts/test-pet-assets.mjs",
+    "test:window-geometry": "npm run build && node scripts/test-window-geometry.mjs",
+    "test:pet-edge-preview": "npm run build && node scripts/test-pet-edge-preview.mjs",
+    "test:status-actions": "node scripts/test-status-actions.mjs",
+    "test:app-shell": "node scripts/test-app-shell.mjs",
+    "test:release": "npm run build && npm run typecheck && node scripts/test-local-store.mjs && node scripts/test-zstd-frame.mjs && node scripts/test-usage-history.mjs && node scripts/test-usage-repair.mjs && node scripts/test-main-media.mjs && node scripts/test-codex-monitor.mjs && node scripts/test-panel-ui.mjs && node scripts/test-window-geometry.mjs && node scripts/test-pet-assets.mjs && node scripts/test-pet-interactions.mjs && node scripts/test-pet-edge-preview.mjs && node scripts/test-status-actions.mjs && node scripts/test-app-shell.mjs && python3 scripts/audit-v1-action-visuals.py && python3 scripts/verify-frozen-actions.py && node scripts/check-worktree.mjs",
+    "build:v1-fur-candidate": "node scripts/build-v1-fur-color-calibration.mjs",
+    "audit:v1-actions": "python3 scripts/audit-v1-action-visuals.py",
+    "verify:frozen-actions": "python3 scripts/verify-frozen-actions.py"
+  },
+  "keywords": [
+    "ai",
+    "desktop-pet",
+    "electron",
+    "panda"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@electron/packager": "^20.3.0",
+    "@types/node": "^26.0.1",
+    "electron": "^42.11.18",
+    "lucide-static": "^1.25.0",
+    "playwright-core": "^1.61.1",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "koffi": "3.4.1"
+  }
+}

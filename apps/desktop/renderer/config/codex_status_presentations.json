@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "mappings": {
+    "idle": {
+      "actionId": "idle",
+      "ambientActionIds": ["blink"],
+      "restAfterMs": 60000
+    },
+    "thinking": {
+      "actionId": "roll",
+      "repeatDelayMsRange": [3000, 5000]
+    },
+    "working": {
+      "actionId": "typing"
+    },
+    "waiting": {
+      "actionId": "walk",
+      "repeatDelayMsRange": [4000, 7000]
+    },
+    "completed": {
+      "actionId": "lie_down"
+    },
+    "failed": {
+      "actionId": "white_flag"
+    }
+  },
+  "connectionModes": {
+    "not_running": {
+      "actionId": "idle",
+      "ambientActionIds": ["blink", "lie_down"],
+      "awakeMsRange": [35000, 45000],
+      "restActivityIds": ["walk", "roll"],
+      "activityDelayMsRange": [7000, 11000],
+      "napMsRange": [18000, 26000],
+      "sleepFrameIndexes": [13, 14, 15, 14],
+      "sleepFrameDurationMs": 800
+    }
+  }
+}

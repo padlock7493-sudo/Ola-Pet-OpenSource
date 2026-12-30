@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self';"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ola宠分享图</title>
+    <link rel="stylesheet" href="./share.css" />
+  </head>
+  <body>
+    <main class="share-shell">
+      <header class="share-header">
+        <div>
+          <p>Ola Pet</p>
+          <div class="share-heading">
+            <h1>今日分享图</h1>
+            <button id="rulesButton" class="rules-button" type="button" aria-label="查看称号规则" aria-haspopup="dialog" aria-controls="rulesDialog" hidden>?</button>
+          </div>
+        </div>
+        <button id="closeButton" class="icon-button" type="button" title="关闭" aria-label="关闭">
+          <img src="./assets/icons/x.svg" alt="" />
+        </button>
+      </header>
+
+      <section id="previewStage" class="preview-stage" aria-label="分享图预览" aria-busy="true">
+        <p id="loadingText" class="loading-text">正在载入…</p>
+        <img id="sharePreview" class="share-preview" alt="Ola宠今日统计分享图" hidden />
+      </section>
+
+      <div id="shareActions" class="share-actions" role="group" aria-label="图片操作">
+        <p id="shareFeedback" class="share-feedback" aria-live="polite"></p>
+        <button id="copyButton" class="secondary-button" type="button" disabled>复制图片</button>
+        <button id="saveButton" class="primary-button" type="button" disabled>保存 PNG</button>
+      </div>
+    </main>
+    <dialog id="rulesDialog" class="rules-dialog" aria-labelledby="rulesHeading">
+      <header>
+        <h2 id="rulesHeading">称号规则</h2>
+        <form method="dialog">
+          <button class="icon-button" type="submit" aria-label="关闭称号规则" autofocus>
+            <img src="./assets/icons/x.svg" alt="" />
+          </button>
+        </form>
+      </header>
+      <table>
+        <thead><tr><th scope="col">称号</th><th scope="col">累计 Token</th></tr></thead>
+        <tbody id="rulesTiers"></tbody>
+      </table>
+    </dialog>
+    <script type="module" src="./share.js"></script>
+  </body>
+</html>

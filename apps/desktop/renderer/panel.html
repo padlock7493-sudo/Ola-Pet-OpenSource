@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self';"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ola宠状态</title>
+    <link rel="stylesheet" href="./panel.css" />
+  </head>
+  <body>
+    <canvas
+      id="bambooAnimation"
+      class="bamboo-decoration"
+      width="256"
+      height="384"
+      aria-hidden="true"
+    ></canvas>
+
+    <main class="panel-shell">
+      <header class="panel-header">
+        <section class="profile-summary" aria-label="个人资料">
+          <button id="avatarButton" class="avatar-button interactive" type="button" title="更换头像">
+            <img id="avatarImage" alt="用户头像" hidden />
+            <img
+              id="avatarDefault"
+              class="avatar-default"
+              src="./assets/panel/default-avatar-lie-down.png"
+              alt=""
+              aria-hidden="true"
+            />
+            <span id="avatarFallback" aria-hidden="true" hidden>主</span>
+          </button>
+          <div class="profile-copy interactive">
+            <p>
+              <label for="ownerName">主人</label>
+              <input
+                id="ownerName"
+                class="profile-name-input"
+                value="主人"
+                maxlength="4"
+                autocomplete="off"
+                spellcheck="false"
+                aria-label="主人称呼"
+                required
+              />
+            </p>
+            <p>
+              <label for="petName">昵称</label>
+              <input
+                id="petName"
+                class="profile-name-input"
+                value="Ola"
+                maxlength="4"
+                autocomplete="off"
+                spellcheck="false"
+                aria-label="宠物昵称"
+                required
+              />
+            </p>
+            <span id="profileSaveStatus" class="visually-hidden" aria-live="polite"></span>
+          </div>
+        </section>
+
+        <section class="growth-summary" aria-labelledby="growthTitle">
+          <div class="growth-heading">
+            <p id="growthTitle">成长等级 <strong>Lv.<span id="levelValue">0</span></strong></p>
+            <span id="xpText" class="xp-text">0 / 500</span>
+          </div>
+          <div
+            id="levelProgress"
+            class="progress-track"
+            role="progressbar"
+            aria-valuemin="0"
+            aria-valuemax="500"
+            aria-valuenow="0"
+          >
+            <div id="levelProgressFill" class="progress-fill"></div>
+          </div>
+          <div
+            id="growthRank"
+            class="growth-rank"
+            role="img"
+            aria-label="成长徽章：1颗星星"
+          ></div>
+        </section>
+
+        <nav class="header-actions interactive" aria-label="面板操作">
+          <button id="shareButton" class="icon-button" type="button" title="生成分享图" aria-label="生成分享图">
+            <img src="./assets/icons/share-2.svg" alt="" />
+          </button>
+        </nav>
+      </header>
+
+      <div class="panel-content" aria-label="Codex 状态与统计">
+        <button
+          id="reconnectButton"
+          class="connection-control interactive"
+          type="button"
+          title="重新检测 Codex"
+        >
+          <span id="connectionDot" class="status-orb not-running" aria-hidden="true"></span>
+          <span class="connection-copy">
+            <span class="connection-item">
+              <span>Codex 状态：</span>
+              <strong id="connectionText">未检测到 Codex</strong>
+            </span>
+            <span class="connection-item">
+              <span>任务状态：</span>
+              <strong id="activityText">空闲</strong>
+            </span>
+          </span>
+          <img src="./assets/icons/refresh-cw.svg" alt="" aria-hidden="true" />
+        </button>
+
+        <section class="metric-list" aria-label="今日统计摘要">
+          <div class="metric-row">
+            <span>今日 Token</span>
+            <strong id="todayTokens">--</strong>
+          </div>
+          <div class="metric-row">
+            <span>累计 Token</span>
+            <strong id="totalTokens">--</strong>
+          </div>
+          <div class="metric-row compact">
+            <span>今日完成</span>
+            <strong><span id="completedTasks">0</span><small> 次</small></strong>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div class="desk-scene" aria-hidden="true">
+      <canvas
+        id="deskAnimation"
+        class="desk-companion"
+        width="304"
+        height="254"
+      ></canvas>
+    </div>
+
+    <dialog id="profileDialog" class="modal">
+      <div class="modal-heading">
+        <h2>头像</h2>
+        <button id="profileCloseButton" class="icon-button" type="button" title="关闭" aria-label="关闭">
+          <img src="./assets/icons/x.svg" alt="" />
+        </button>
+      </div>
+
+      <div class="avatar-actions">
+        <button id="chooseAvatarButton" class="secondary-button" type="button">选择头像</button>
+        <button id="resetAvatarButton" class="quiet-button" type="button">恢复默认</button>
+      </div>
+      <p id="profileError" class="form-error" hidden></p>
+    </dialog>
+
+    <script type="module" src="./panel.js"></script>
+  </body>
+</html>

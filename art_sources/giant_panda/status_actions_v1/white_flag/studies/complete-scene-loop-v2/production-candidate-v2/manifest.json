@@ -1,0 +1,445 @@
+{
+  "status": "transparent-production-candidate-ready-for-review",
+  "sourcePolicy": "complete-scene foreground extraction; no body-part crop or prop overlay",
+  "sourceFrames": [
+    {
+      "id": "a",
+      "source": "source/pose-a-notice.png",
+      "estimatedBackground": [
+        236,
+        240,
+        236
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 11616
+    },
+    {
+      "id": "aab",
+      "source": "source/pose-aab-quarter.png",
+      "estimatedBackground": [
+        236,
+        241,
+        237
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 9865
+    },
+    {
+      "id": "ab",
+      "source": "source/pose-ab-mid.png",
+      "estimatedBackground": [
+        236,
+        241,
+        237
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 10015
+    },
+    {
+      "id": "abb",
+      "source": "source/pose-abb-quarter.png",
+      "estimatedBackground": [
+        236,
+        242,
+        238
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 20925
+    },
+    {
+      "id": "b",
+      "source": "source/pose-b-grip.png",
+      "estimatedBackground": [
+        236,
+        241,
+        238
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 26389
+    },
+    {
+      "id": "bbc",
+      "source": "source/pose-bbc-quarter.png",
+      "estimatedBackground": [
+        236,
+        242,
+        238
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 22053
+    },
+    {
+      "id": "bc",
+      "source": "source/pose-bc-mid.png",
+      "estimatedBackground": [
+        233,
+        242,
+        238
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 6592
+    },
+    {
+      "id": "bcc",
+      "source": "source/pose-bcc-quarter.png",
+      "estimatedBackground": [
+        236,
+        242,
+        238
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 12886
+    },
+    {
+      "id": "c",
+      "source": "source/pose-c-low-lift.png",
+      "estimatedBackground": [
+        235,
+        241,
+        237
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 10793
+    },
+    {
+      "id": "ccd",
+      "source": "source/pose-ccd-quarter.png",
+      "estimatedBackground": [
+        235,
+        242,
+        238
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 10443
+    },
+    {
+      "id": "cd",
+      "source": "source/pose-cd-mid.png",
+      "estimatedBackground": [
+        234,
+        242,
+        238
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 36757
+    },
+    {
+      "id": "cdd",
+      "source": "source/pose-cdd-quarter.png",
+      "estimatedBackground": [
+        234,
+        242,
+        239
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 28049
+    },
+    {
+      "id": "d",
+      "source": "source/pose-d-high.png",
+      "estimatedBackground": [
+        234,
+        241,
+        237
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 31955
+    },
+    {
+      "id": "e",
+      "source": "source/pose-e-sway-left.png",
+      "estimatedBackground": [
+        234,
+        241,
+        238
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 30046
+    },
+    {
+      "id": "ef",
+      "source": "source/pose-ef-half-blink.png",
+      "estimatedBackground": [
+        232,
+        241,
+        238
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 30286
+    },
+    {
+      "id": "f",
+      "source": "source/pose-f-blink.png",
+      "estimatedBackground": [
+        233,
+        242,
+        238
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 29224
+    },
+    {
+      "id": "g",
+      "source": "source/pose-g-sway-right.png",
+      "estimatedBackground": [
+        233,
+        241,
+        238
+      ],
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "removedSourceShadowPixels": 30960
+    }
+  ],
+  "runtimeFrames": [
+    {
+      "index": 0,
+      "sourceId": "a",
+      "file": "frame_000.png",
+      "durationMs": 180,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 4,
+      "sha256": "85d3b5efff77256a47b282da574cb1c21b9046b9aefcac0b517698c6c65c7149"
+    },
+    {
+      "index": 1,
+      "sourceId": "aab",
+      "file": "frame_001.png",
+      "durationMs": 140,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 12,
+      "sha256": "051cc88ce81432b1a5b2f827844c2379dd8eac8bf5eacc25256b51e5432c1932"
+    },
+    {
+      "index": 2,
+      "sourceId": "ab",
+      "file": "frame_002.png",
+      "durationMs": 120,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 19,
+      "sha256": "85a2912a32b72499f9e65048d9243c71e72f52ad0d3129b72be29d32e5621810"
+    },
+    {
+      "index": 3,
+      "sourceId": "abb",
+      "file": "frame_003.png",
+      "durationMs": 150,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 39,
+      "sha256": "c5999924eea516e9721b106adea929a4eab9b9bff5e76383cafef2a9d20bc025"
+    },
+    {
+      "index": 4,
+      "sourceId": "b",
+      "file": "frame_004.png",
+      "durationMs": 125,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 60,
+      "sha256": "46c28a6a403070016477cdb417792a730d3d86bf5c7e32ade267b07672479a09"
+    },
+    {
+      "index": 5,
+      "sourceId": "bbc",
+      "file": "frame_005.png",
+      "durationMs": 115,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 60,
+      "sha256": "d62d77e47fc7dd32b91cb721fe240932652fcbb7e261704137752a0215bdeaea"
+    },
+    {
+      "index": 6,
+      "sourceId": "bc",
+      "file": "frame_006.png",
+      "durationMs": 145,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 74,
+      "sha256": "5d8412c47851b0d6242c8829422ae3b5efa3f5a2ff2a6508b95fa67e37943a85"
+    },
+    {
+      "index": 7,
+      "sourceId": "bcc",
+      "file": "frame_007.png",
+      "durationMs": 125,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 83,
+      "sha256": "a39e973309e450f1a17ccf5d000aeae9bdc32763aee7f3cd73002eee78d452a7"
+    },
+    {
+      "index": 8,
+      "sourceId": "c",
+      "file": "frame_008.png",
+      "durationMs": 115,
+      "removedShadowPixels": 178,
+      "removedFragmentPixels": 59,
+      "sha256": "b733f1afbf3341f1e8aaae09086eaf730147534bdbd6d8cc05748d6463d327f3"
+    },
+    {
+      "index": 9,
+      "sourceId": "ccd",
+      "file": "frame_009.png",
+      "durationMs": 155,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 92,
+      "sha256": "63d9b5c7be31a9a692b65cf02988a2eb2e533361a688e00d120ea98699e9a427"
+    },
+    {
+      "index": 10,
+      "sourceId": "cd",
+      "file": "frame_010.png",
+      "durationMs": 135,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 71,
+      "sha256": "c373faccb11bf3ee192cd1492d75671291b5e7e27d56a948b0254a917e7780f2"
+    },
+    {
+      "index": 11,
+      "sourceId": "cdd",
+      "file": "frame_011.png",
+      "durationMs": 125,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 82,
+      "sha256": "9435145325976871296c04f0aa798c59749bad864c61b7071e802e42fa690c6a"
+    },
+    {
+      "index": 12,
+      "sourceId": "d",
+      "file": "frame_012.png",
+      "durationMs": 220,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 86,
+      "sha256": "c9afb0e2c1ba5bd7e7bb0bd73f011d9d79c8fc84372425310b260f411d849173"
+    },
+    {
+      "index": 13,
+      "sourceId": "e",
+      "file": "frame_013.png",
+      "durationMs": 140,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 109,
+      "sha256": "236a63572986ae5186e318c26b39ccd4b9d6902fdc2b9967c18690e9d707fce0"
+    },
+    {
+      "index": 14,
+      "sourceId": "ef",
+      "file": "frame_014.png",
+      "durationMs": 120,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 115,
+      "sha256": "80023521cdfcad670e9ecd2a28e5c2df89d8f77688402dafaae467225a3c5e4a"
+    },
+    {
+      "index": 15,
+      "sourceId": "f",
+      "file": "frame_015.png",
+      "durationMs": 140,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 93,
+      "sha256": "b465144baa183c6bf69d7c3c852ec1a6c389785146178f168a3f4bfe88be4bdb"
+    },
+    {
+      "index": 16,
+      "sourceId": "ef",
+      "file": "frame_016.png",
+      "durationMs": 160,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 115,
+      "sha256": "80023521cdfcad670e9ecd2a28e5c2df89d8f77688402dafaae467225a3c5e4a"
+    },
+    {
+      "index": 17,
+      "sourceId": "e",
+      "file": "frame_017.png",
+      "durationMs": 130,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 109,
+      "sha256": "236a63572986ae5186e318c26b39ccd4b9d6902fdc2b9967c18690e9d707fce0"
+    },
+    {
+      "index": 18,
+      "sourceId": "g",
+      "file": "frame_018.png",
+      "durationMs": 110,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 90,
+      "sha256": "8b4c4ec418035765366b845243df9a04223c3f787318bf6067707a47f03f5329"
+    },
+    {
+      "index": 19,
+      "sourceId": "d",
+      "file": "frame_019.png",
+      "durationMs": 115,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 86,
+      "sha256": "c9afb0e2c1ba5bd7e7bb0bd73f011d9d79c8fc84372425310b260f411d849173"
+    },
+    {
+      "index": 20,
+      "sourceId": "e",
+      "file": "frame_020.png",
+      "durationMs": 145,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 109,
+      "sha256": "236a63572986ae5186e318c26b39ccd4b9d6902fdc2b9967c18690e9d707fce0"
+    },
+    {
+      "index": 21,
+      "sourceId": "g",
+      "file": "frame_021.png",
+      "durationMs": 165,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 90,
+      "sha256": "8b4c4ec418035765366b845243df9a04223c3f787318bf6067707a47f03f5329"
+    },
+    {
+      "index": 22,
+      "sourceId": "e",
+      "file": "frame_022.png",
+      "durationMs": 190,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 109,
+      "sha256": "236a63572986ae5186e318c26b39ccd4b9d6902fdc2b9967c18690e9d707fce0"
+    },
+    {
+      "index": 23,
+      "sourceId": "d",
+      "file": "frame_023.png",
+      "durationMs": 170,
+      "removedShadowPixels": 0,
+      "removedFragmentPixels": 86,
+      "sha256": "c9afb0e2c1ba5bd7e7bb0bd73f011d9d79c8fc84372425310b260f411d849173"
+    }
+  ]
+}

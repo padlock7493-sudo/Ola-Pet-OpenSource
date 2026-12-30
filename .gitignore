@@ -1,0 +1,75 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.AppleDB/
+__MACOSX/
+
+# Windows Explorer caches and crash reports
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.dmp
+*.stackdump
+
+# Obsidian local workspace settings
+.obsidian/
+
+# Editor and local environment
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+diagnostics/
+local-data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+secure-store
+
+# Private Codex profiles, session logs, signing files and local screenshots
+.codex/
+auth.json
+*.jsonl
+*.jsonl.zst
+*.p12
+*.pfx
+*.p8
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
+Backups/
+**/profile/avatar*.png
+ola-pet-panel-capture*.png
+Ola-Pet-Annual-*.png
+Ola-Pet-????-??-??*.png
+ola-pet-panel-current*.png
+ola-pet-panel-motion-v4*.gif
+ola-pet-share-card-horizontal-v1*.png
+ola-pet-share-window-horizontal-v1*.png
+
+# Generated language/tool caches
+__pycache__/
+*.py[cod]
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+out/
+release/
+release-action-cycle/
+coverage/
+
+# Local environment variables
+.env
+.env.*
+!.env.example

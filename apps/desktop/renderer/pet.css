@@ -1,0 +1,89 @@
+/*
+ * 透明桌宠舞台与最小操作反馈。
+ * Transparent desktop-pet stage and minimal operational feedback.
+ */
+:root {
+  color-scheme: light;
+  font-family:
+    Inter, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  user-select: none;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+}
+
+.pet-shell {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  cursor: default;
+}
+
+.pet-shell:active {
+  cursor: none !important;
+}
+
+html.dragging-cursor,
+html.dragging-cursor body,
+html.dragging-cursor .pet-shell,
+html.dragging-cursor .pet-shell * {
+  cursor: none !important;
+}
+
+.sprite-stage,
+.pet-fx-sprite,
+.pet-sprite,
+.debug-overlay {
+  position: absolute;
+}
+
+.sprite-stage {
+  inset: 0;
+}
+
+.pet-fx-sprite,
+.pet-sprite {
+  pointer-events: none;
+  transform-origin: center center;
+  user-select: none;
+}
+
+.pet-sprite {
+  filter: drop-shadow(0 10px 20px rgba(15, 23, 42, 0.2));
+}
+
+.pet-sprite.no-extra-shadow {
+  filter: none;
+}
+
+/* 开发者碰撞盒，仅在 debug=boxes 时显示。 / Developer hit boxes, visible only with debug=boxes. */
+.debug-overlay {
+  inset: 0;
+  pointer-events: none;
+}
+
+.debug-box {
+  position: absolute;
+  box-sizing: border-box;
+  border-width: 1px;
+  border-style: dashed;
+  opacity: 0.9;
+}
+
+.debug-box.safe {
+  border-color: #7c3aed;
+}
+
+.debug-box.click {
+  border-color: #f59e0b;
+}
+
+.debug-box.body {
+  border-color: #06b6d4;
+}

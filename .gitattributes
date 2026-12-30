@@ -1,0 +1,4 @@
+# Frozen resource hashes must be identical on Windows and macOS.
+apps/desktop/renderer/assets/characters/giant_panda/v1/action_manifest.json text eol=lf
+# Keep the test CLI executable by a Unix shebang after extracting a Windows archive.
+scripts/fixtures/codex-account.cjs text eol=lf
